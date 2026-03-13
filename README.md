@@ -1,2 +1,3 @@
 # Rajath
-hi good morning
+
+Hi! 👋 Welcome to the Rajath repository.
